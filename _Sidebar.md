@@ -1,1 +1,1 @@
-Teste
+![ThingProvider logo](https://lh4.googleusercontent.com/EhSPb7RK8Q855WFc5Mv0QhGqUrK59XlQZIrtsxLCDN7IUNqh_smBKjZofiVphcO3Jje_P2AcHwTAAMw6i0xi=w1366-h588)
