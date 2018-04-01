@@ -1,1 +1,1 @@
-![ThingProvider logo](https://lh4.googleusercontent.com/EhSPb7RK8Q855WFc5Mv0QhGqUrK59XlQZIrtsxLCDN7IUNqh_smBKjZofiVphcO3Jje_P2AcHwTAAMw6i0xi=w1366-h588)
+![alt text](https://lh4.googleusercontent.com/KlPvXU6etd2xDB_iFwJ-3wtmvzE4nOsBlj1n_C4mC5YFPddwiT2xD1zvTXhtV63254my9VfVBhxFSNG40nKj=w1366-h588)
