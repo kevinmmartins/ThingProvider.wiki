@@ -48,3 +48,8 @@ As alterações de escopo geram uma mudança grande no escopo inicial onde será
 ## Valores agregados:
 
 A alteração de escopo gera valor para a apresentação do projeto compondo um sistema coerente ao curso e viabilizando sua aplicação.
+
+## Prazos:
+
+O segundo release do projeto tem a deadline em dezembro de 2018 onde o MVP será entregue e apresentado.
+As alterações do escopo inicial serão implementadas em um terceiro release ainda não planejado continuando as aplicações dos conceitos da mentoria neste projeto. Após a entrega do segundo relase o projeto passará a ter um escopo aberto e utilizar Scrum em vez de kanban permitindo uma flexibilidade em aplicações de evolutivas e reestruturações.
