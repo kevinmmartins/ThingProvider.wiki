@@ -14,3 +14,6 @@
 
 ## ThingProvider nodes
 ![alt text](https://user-images.githubusercontent.com/20428703/39310041-cd4ea562-493f-11e8-8bae-076a77e37d27.png)
+
+## Project proposal changes 
+![Changes](https://user-images.githubusercontent.com/20428703/44628763-e0c53880-a91c-11e8-8841-1c645dcaa6ba.png)
