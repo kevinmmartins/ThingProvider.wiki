@@ -67,6 +67,8 @@ Ao realizar uma requisição sobre os dados desse serviço é esperado:
 
  ![alt text](https://user-images.githubusercontent.com/20428703/46261080-3f09ac00-c4c5-11e8-982a-73fd16d4cec5.png)
 
+# Resultados:
+
 Na primeira requsição onde os valores de resposta não estava cacheados foram necessários 1658 ms para o cliente receber uma resposta , já na segunda com os valores válidos e cacheados foram necessários 371 ms o que corresponde a uma redução de 77,63 %. Com os valores cacheados é possível escalar o módulo de serviços para que a maioria das requsições tenham uma boa parformance e apenas a requsição com cache inválido irá até o endpoint do serviço buscar a informação.
 
 
